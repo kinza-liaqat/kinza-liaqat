@@ -16,7 +16,7 @@ custom design, clean structure, fast loading, and pages built to turn visitors i
 ## Featured work
 
 ### MedSite Studio: healthcare agency website
-A bilingual English/Arabic agency site for clinic websites, with a full Arabic RTL layout,
+A bilingual English/Arabic agency site for clinic websites, with an Arabic RTL mode,
 clinic portfolio, specialty templates, pricing calculator and a live clinic booking demo.
 [Live site](https://kinza-liaqat.github.io/medsite-studio-healthcare-agency/) · [Code](https://github.com/kinza-liaqat/medsite-studio-healthcare-agency)
 
@@ -47,12 +47,6 @@ A dark, editorial course platform with course search and filters, wishlist, enro
 a lesson player with progress tracking, quizzes and certificates.
 [Live site](https://kinza-liaqat.github.io/brightpath-academy/) · [Code](https://github.com/kinza-liaqat/brightpath-academy)
 
-### More portfolio work
-- **LUMARA**: luxury body & skincare storefront with shop filters, ritual builder, cart and checkout
-- **Maison Velours**: fine-dining site with menu filters and table reservations
-- **Velora Skincare**: D2C skincare store with skin quiz, cart and checkout
-- **Aurelia Estates**: luxury real-estate site with property filters and a mortgage calculator
-- **Northpeak**: six-page B2B SaaS website built logo-first around a custom brand mark
 
 ## How I work
 
